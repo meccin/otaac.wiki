@@ -1,3 +1,4 @@
+```
 --
 -- Estrutura da tabela 'otaac_posts'
 --
@@ -13,3 +14,4 @@ CREATE TABLE otaac_posts (
 );
 
 -- --------------------------------------------------------
+```
