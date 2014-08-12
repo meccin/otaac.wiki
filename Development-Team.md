@@ -1,7 +1,7 @@
 ### Main functions
 * Avuenja (Marcelo Carvalho)
 
-### Others functions
+### Main code snippets
 * Lordfire (Ranieri Althoff)
 * GPedro (Gabriel Pedro)
 * Renato (Renato Ribeiro)
