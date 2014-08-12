@@ -1,7 +1,7 @@
-### Main functions
+**Main functions**
 * Avuenja (Marcelo Carvalho)
 
-### Thanks to:
+**Thanks to:**
 * Lordfire (Ranieri Althoff)
 * GPedro (Gabriel Pedro)
 * Renato (Renato Ribeiro)
