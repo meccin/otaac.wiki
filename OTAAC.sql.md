@@ -7,6 +7,7 @@ CREATE TABLE otaac_posts (
     id int unsigned not null auto_increment primary key,
     title varchar(80) not null,
     body text not null,
+    situation char(1) not null default 'A' comment 'A = Active, I = Inactive',
     created datetime,
     created_by int not null,
     modified datetime,
