@@ -14,4 +14,16 @@ CREATE TABLE otaac_posts (
 );
 
 -- --------------------------------------------------------
+
+--
+-- Estrutura da tabela 'otaac_translations'
+--
+
+CREATE TABLE otaac_translations() {
+    id int unsigned not null auto_increment primary key,
+    en_us varchar(255) not null,
+    pt_br varchar(255) not null,
+}
+
+-- --------------------------------------------------------
 ```
