@@ -4,3 +4,6 @@
 * Character view
 * Character search
 * Highscores
+* Home news
+* Admin Panel (Dashboard)
+* Admin Panel (Create and Consult news)
