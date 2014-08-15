@@ -6,4 +6,5 @@
 * Highscores
 * Home news
 * Admin Panel (Dashboard)
-* Admin Panel (Create and Consult news)
+* Admin Panel (CRUD Posts)
+* List of guilds
