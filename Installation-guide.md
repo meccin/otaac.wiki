@@ -4,13 +4,12 @@
 * Apache or Nginx
 * PHP 5.5+
 * MySQL
-* OpenTibia Server (Available only to TFS1.0)
+* OpenTibia Server (Available only to TFS1.0 or TFS0.3.6)
 
 ### Installation
 After downloading the pack OTAAC do the following steps:
 
-* Copy and rename the file called config.php file to config.php.default found in **aac/**
-* Copy and rename the file called database.php database.php.default to file found in **aac/app/Config/**
+* Copy and rename the file called config.php file to config-default.php found in **aac/**
 * Edit the config.php file with your database server. File found in **aac/**
 
 Open your MySQL manager like SQLyog or as PHPMyAdmin and do the following steps:
@@ -26,13 +25,12 @@ Open your MySQL manager like SQLyog or as PHPMyAdmin and do the following steps:
 * Apache or Nginx (Or complete web package. Ex: XAMPP)
 * PHP 5.5+
 * MySQL
-* OpenTibia Server (Available only to TFS1.0)
+* OpenTibia Server (Available only to TFS1.0 or TFS0.3.6)
 
 ### Installation
 After downloading the pack OTAAC do the following steps:
 
-* Copy and rename the file called config.php file to config.php.default found in **aac/**
-* Copy and rename the file called database.php database.php.default to file found in **aac/app/Config/**
+* Copy and rename the file called config.php file to config-default.php found in **aac/**
 * Edit the config.php file with your database server. File found in **aac/**
 
 Open your MySQL manager like SQLyog or as PHPMyAdmin and do the following steps:
