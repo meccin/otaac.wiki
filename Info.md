@@ -14,6 +14,7 @@
 `* Manager pages`
 `* Guild list`
 `* Library pages`
+`* Server settings in Admin Panel `
 
 ## In progress:
 `* manager guild`
@@ -23,5 +24,4 @@
 `* Live casts`
 `* Guild war`
 `* Shop`
-`* Server settings in Admin Panel `
 `* Translate`
