@@ -13,6 +13,7 @@
 `* Invited guild`
 `* Manager pages`
 `* Guild list`
+`* Library pages`
 
 ## In progress:
 `* manager guild`
@@ -21,7 +22,6 @@
 `* House`
 `* Live casts`
 `* Guild war`
-`* Library pages`
 `* Shop`
 `* Server settings in Admin Panel `
 `* Translate`
