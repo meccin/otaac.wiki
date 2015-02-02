@@ -17,7 +17,7 @@ CREATE TABLE otaac_posts (
 -- --------------------------------------------------------
 
 --
--- Estrutura da tabela 'otaac_translations'
+-- Estrutura da tabela 'otaac_translations' NOT used
 --
 
 CREATE TABLE otaac_translations (
