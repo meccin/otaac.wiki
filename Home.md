@@ -1,3 +1,3 @@
 Welcome to the OTAAC wiki!
 
-[Info](https://github.com/Avuenja/OTAAC/wiki/Info)
+[To-Do](https://github.com/Avuenja/OTAAC/wiki/To-Do)
