@@ -15,9 +15,10 @@
 * `Guild list`
 * `Library pages`
 * `Server settings in Admin Panel `
+* `Recovery Key system for accounts`
 
 ## In progress:
-* `Recovery Key system for accounts`
+* `Forgot password system`
 * `manager guild` (change member rank, give permissions to guild page as rank)
 
 ## The do:
@@ -26,4 +27,3 @@
 * `Guild war`
 * `Shop`
 * `Translate`
-* `Forgot password system`
