@@ -13,12 +13,13 @@
 * `Invited guild`
 * `Manager pages`
 * `Guild list`
-* `Library pages`
+* `Library pages (structure)`
 * `Server settings in Admin Panel `
 * `Recovery Key system for accounts`
 * `Forgot password system`
 
 ## In progress:
+* `Library pages (content)`
 * `manager guild` (change member rank, give permissions to guild page as rank)
 
 ## The do:
